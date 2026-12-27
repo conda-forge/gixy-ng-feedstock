@@ -1,5 +1,5 @@
 context:
-  version: "0.2.71"
+  version: "0.2.72"
 
 package:
   name: gixy-ng
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/gixy_ng/gixy_ng-${{ version }}.tar.gz
-  sha256: 66ef691f6af31b3d041aeba3817940c52faabfcb9eef186519a216ec3263ed4d
+  sha256: 94be9722c2c500bd84a3a84b1380ae872b9a776d43a6c1507267c25c2e0c0e6c
 
 build:
   number: 0
